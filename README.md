@@ -47,52 +47,11 @@ motto:      "build → break → learn → ship"
 
 <div align="center">
 
-<table>
-  <tr>
-    <td align="center" width="130">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="65" height="65" alt="JavaScript" />
-      <br/><sub><b>JavaScript</b></sub>
-    </td>
-    <td align="center" width="130">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="65" height="65" alt="Java" />
-      <br/><sub><b>Java</b></sub>
-    </td>
-    <td align="center" width="130">
-      <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="65" height="65" alt="Node.js" />
-      <br/><sub><b>Node.js</b></sub>
-    </td>
-    <td align="center" width="130">
-      <img src="https://skillicons.dev/icons?i=express&theme=light" width="65" height="65" alt="Express.js" />
-      <br/><sub><b>Express.js</b></sub>
-    </td>
-    <td align="center" width="130">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="65" height="65" alt="MongoDB" />
-      <br/><sub><b>MongoDB</b></sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="130">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="65" height="65" alt="HTML5" />
-      <br/><sub><b>HTML5</b></sub>
-    </td>
-    <td align="center" width="130">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="65" height="65" alt="CSS3" />
-      <br/><sub><b>CSS3</b></sub>
-    </td>
-    <td align="center" width="130">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="65" height="65" alt="Git" />
-      <br/><sub><b>Git</b></sub>
-    </td>
-    <td align="center" width="130">
-      <img src="https://img.icons8.com/ios-glyphs/90/ffffff/github.png" width="65" height="65" alt="GitHub" />
-      <br/><sub><b>GitHub</b></sub>
-    </td>
-    <td align="center" width="130">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="65" height="65" alt="VS Code" />
-      <br/><sub><b>VS Code</b></sub>
-    </td>
-  </tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ashokvarma1188/ashokvarma1188/main/assets/techstack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ashokvarma1188/ashokvarma1188/main/assets/techstack-light.svg">
+  <img alt="Tech stack: JavaScript, Java, Node.js, Express.js, MongoDB, HTML5, CSS3, Git, GitHub, VS Code" src="https://raw.githubusercontent.com/ashokvarma1188/ashokvarma1188/main/assets/techstack-dark.svg" width="900">
+</picture>
 
 </div>
 
