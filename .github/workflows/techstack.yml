@@ -1,0 +1,18 @@
+name: Build animated tech stack
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/techstack.py
+      - run: |
+          rm -f devicon-*.tgz
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/techstack-dark.svg assets/techstack-light.svg
+          git commit -m "Add animated tech stack" || echo "no changes"
+          git push
