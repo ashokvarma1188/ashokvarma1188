@@ -50,11 +50,11 @@ motto:      "build → break → learn → ship"
 <table>
   <tr>
     <td align="center" width="130">
-      <img src="https://techstack-generator.vercel.app/js-icon.svg" width="65" height="65" alt="JavaScript" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="65" height="65" alt="JavaScript" />
       <br/><sub><b>JavaScript</b></sub>
     </td>
     <td align="center" width="130">
-      <img src="https://techstack-generator.vercel.app/java-icon.svg" width="65" height="65" alt="Java" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="65" height="65" alt="Java" />
       <br/><sub><b>Java</b></sub>
     </td>
     <td align="center" width="130">
