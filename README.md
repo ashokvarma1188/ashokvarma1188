@@ -36,7 +36,7 @@ motto:      "build → break → learn → ship"
 ```
 
 - 🎓 Final-year **B.Tech** student at **VIT-AP University**
-- 💻 I build **full-stack web applications** — React on the front, Node + Express + MongoDB behind it
+- 💻 I build **full-stack web applications** — HTML, CSS and JavaScript on the front, Node + Express + MongoDB behind it
 - 🧩 **403+ problems** solved on LeetCode, still grinding
 - 🚀 Open to **internships** and **entry-level opportunities**
 - 🤝 Always up for collaborating on something interesting
